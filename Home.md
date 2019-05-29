@@ -16,5 +16,5 @@ The module will only need its TX connected to the RX pin on the Arduino.  Depend
 
 The WL-134 module will also require power.  Make sure that VCC is connected to the proper voltage that your device requires, usually 9v.  The GND must be connected to the Arduino GND so the serial communications will work; but do not interconnect the VCC!
 
-## [Rfid134 object](https://github.com/Makuna/Rtc/wiki/Rfid134-object)
+## [Rfid134 object](https://github.com/Makuna/Rfid134/wiki/Rfid134-object)
 This object will be used to get the RFID information that is read from the RFID tags.
