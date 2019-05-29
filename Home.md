@@ -7,7 +7,7 @@ For quick questions jump on Gitter and ask away.
 # Overview
 This library allows your Arduino project to read packets from the RFID WL-134 module.  It supports both hardware serial and software serial.
 
-[Please see the FAQ for common questions and answers](https://github.com/Makuna/Rfid/wiki/faq).  
+[Please see the FAQ for common questions and answers](https://github.com/Makuna/Rfid134/wiki/faq).  
 
 ## Connecting the Device
 The module will only need its TX connected to the RX pin on the Arduino.  Depending on the actual Arduino board and if hardware or software serial is used, the RX pin will change.  
